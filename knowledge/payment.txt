@@ -1,0 +1,8 @@
+Payment issues are usually resolved
+within 24 hours.
+
+Customer should provide:
+
+Transaction ID
+Payment Method
+Payment Time

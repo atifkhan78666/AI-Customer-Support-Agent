@@ -1,0 +1,7 @@
+Refund requests require:
+
+Order ID
+Reason for refund
+
+Refund processing time:
+5 to 7 business days.
